@@ -31,10 +31,17 @@ sind:
 
 - der ganze Bereich SR 837 Arbeitslosenversicherung einschließlich aller
   Nummern, die mit `837.` beginnen;
+- SR 823.111 Arbeitsvermittlung einschließlich aller Nummern, die mit
+  `823.111.` beginnen, insbesondere SR 823.111.3 Stellenmeldepflicht;
 - exakt SR 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11,
-  822.111, 822.112, 822.113, 822.114, 822.115, 823.11, 823.111 und 823.113;
+  822.111, 822.112, 822.113, 822.114, 822.115, 823.11 und 823.113;
 - vom OR (SR 220) nur der Zehnte Titel über den Arbeitsvertrag, also die
   Art. 319–362.
+
+Die Stellenmeldepflicht-Verordnung wird jährlich neu erlassen. Die SR-Nummer
+823.111.3 bleibt dabei gleich, während sich die AS-Fundstelle und die
+Fedlex-Erlassadresse ändern. Die Auswahl erfolgt nach der SR-Nummer und erfasst
+daher auch die nachfolgenden Jahresverordnungen.
 
 Für das OR liefert Fedlex bei einem Impact die betroffenen Artikel-URIs. Eine
 OR-Änderung wird deshalb nur ausgegeben, wenn mindestens einer dieser Artikel

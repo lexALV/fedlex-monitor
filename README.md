@@ -33,6 +33,8 @@ sind:
   Nummern, die mit `837.` beginnen;
 - SR 823.111 Arbeitsvermittlung einschließlich aller Nummern, die mit
   `823.111.` beginnen, insbesondere SR 823.111.3 Stellenmeldepflicht;
+- exakt SR 0.831.109.268.1 (EG-Verordnung 883/2004) und
+  0.831.109.268.11 (EG-Verordnung 987/2009);
 - exakt SR 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11,
   822.111, 822.112, 822.113, 822.114, 822.115, 823.11 und 823.113;
 - vom OR (SR 220) nur der Zehnte Titel über den Arbeitsvertrag, also die

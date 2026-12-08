@@ -10,12 +10,14 @@
   "allow_empty": false,
   "user_agent": "lexALV-Fedlex-In-Force-Monitor/1.0",
   "selection": {
-    "description": "SR 837 Arbeitslosenversicherung und SR 823.111 Arbeitsvermittlung mit allen Untererlassen; zusätzlich SR 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 und 823.113; beim OR (SR 220) nur der Zehnte Titel (Art. 319–362).",
+    "description": "SR 837 Arbeitslosenversicherung und SR 823.111 Arbeitsvermittlung mit allen Untererlassen; zusätzlich SR 0.831.109.268.1, 0.831.109.268.11, 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 und 823.113; beim OR (SR 220) nur der Zehnte Titel (Art. 319–362).",
     "descriptions": {
-      "fr": "RS 837 Assurance-chômage et RS 823.111 Service de l’emploi avec tous leurs actes subordonnés; en plus RS 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 et 823.113; pour le CO (RS 220), uniquement le titre dixième (art. 319–362).",
-      "it": "RS 837 Assicurazione contro la disoccupazione e RS 823.111 Collocamento con tutti gli atti subordinati; inoltre RS 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 e 823.113; per il CO (RS 220), soltanto il titolo decimo (art. 319–362)."
+      "fr": "RS 837 Assurance-chômage et RS 823.111 Service de l’emploi avec tous leurs actes subordonnés; en plus RS 0.831.109.268.1, 0.831.109.268.11, 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 et 823.113; pour le CO (RS 220), uniquement le titre dixième (art. 319–362).",
+      "it": "RS 837 Assicurazione contro la disoccupazione e RS 823.111 Collocamento con tutti gli atti subordinati; inoltre RS 0.831.109.268.1, 0.831.109.268.11, 101, 173.110, 830.1, 830.11, 832.20, 832.202, 822.11, 822.111, 822.112, 822.113, 822.114, 822.115, 823.11 e 823.113; per il CO (RS 220), soltanto il titolo decimo (art. 319–362)."
     },
     "exact_sr_numbers": [
+      "0.831.109.268.1",
+      "0.831.109.268.11",
       "101",
       "173.110",
       "830.1",
